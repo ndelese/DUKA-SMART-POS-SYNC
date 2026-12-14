@@ -1,0 +1,6 @@
+{
+  "name": "DukaSmart POS",
+  "description": "Mobile-first offline POS, inventory turnover, fraud detection, credit grading, and accounting app for East African shops and wholesalers with English and Kiswahili support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
